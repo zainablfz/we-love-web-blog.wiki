@@ -4,20 +4,16 @@
 * Men willen vaak een perfect product maken en hier een langere tijd (1 jaar) voor nemen
 * Maar je kunt het beste je product zsm opzetten en launchen om vervolgens feedback te krijgen van de gebruikers
 * Have the interest/passion/skills in your own idea - test the essence of your idea without al the extra fluff  
-
 * Don't pay for ads early on because you don't know your customers yet.
 * Focussen op SEO: goede titel en gebruik van de juiste elementen.
 * Is je doelgroep 'developers'? gebruik dan het liefst geen advertenties.
 * Exceed expectations: sell for €80, and give €100 worth of value.
 * Mond tot mond marketing
 * Geen affiliate marketing: dit verlaagd het vertrouwen van de klant, want het is betaald/een advertentie
-
 * Sell one course overtime or several at the same time? - Jad wilde kwaliteit over kwantiteit en heeft er voor gekozen om 1 cursus aan te bieden en zich te focussen op de feedback.
 * Reject investors: houdt de focus op de kwaliteit, het geld komt vanzelf/later.
 * Do things that don't scale, anders kan het snel weer downhill gaan.
 * Gebruik de feedback van je eigen gebruikers/klanten, don't outsource.
-
-
 * Keep cost low
 * The number of free users is not an important metric
 * Favour long term quality

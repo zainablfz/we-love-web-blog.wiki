@@ -1,6 +1,6 @@
 # Is it a bug or a feature? Leren tijdens programmeren
 
-**Tech stack**:
+### Tech stack:
 
 * vue/next of React/next of wordpress;
 * Datocms of sanity of prismic;
